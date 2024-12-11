@@ -1,3 +1,4 @@
+#define ManifestHelper
 #nullable disable // TODO: Enable nullable and review rule
 using BusinessCentral.LinterCop.Helpers;
 using Microsoft.Dynamics.Nav.CodeAnalysis;
