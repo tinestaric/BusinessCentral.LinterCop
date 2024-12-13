@@ -27,7 +27,7 @@
             "type": "shell",
             "command": "code",
             "args": [
-                "C:/Users/Stefan/Documents/AL/ALProject1/"
+                "C:/Users/TineStaric/Documents/AL/ALProject2"
             ],
             "problemMatcher": [],
             "presentation": {
